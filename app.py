@@ -20,8 +20,7 @@ ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "admin123")
 
 @app.route("/")
 def home():
-    return "UniBoard is running."
-
+    return redirect("/student/login")
 
 @app.route("/student/login", methods=["GET", "POST"])
 def student_login():
